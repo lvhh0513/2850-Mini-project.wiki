@@ -15,7 +15,7 @@ T-shirt size - L
 2. When the student selects Minerva, the application must open Minerva within the UniLeeds app.
 3. The student must be able to access their Minerva modules and learning materials through the integrated interface.
 
-## User Story 1 - More Accurate QR code recognisition
+## User Story 2 - More Accurate QR code recognisition
 As a student checking in to lectures, I want the QR scanner to recognize QR codes more accurately, so that I don't have to repeatedly scan the same code.
 
 MoSCoW priority - Must
